@@ -2,10 +2,10 @@
 
 ## 🚀 About Me
 - 🔭 Currently working on: DevOps automation and cloud infrastructure projects
-- 🌱 Learning: Kubernetes, Terraform, and advanced AWS services
-- 💼 Experience: 1.5+ years as a Programmer Analyst / Cloud Ops Engineer at Cognizant (AWS infrastructure for pharma client)
+- 🌱 Learning: Kubernetes, Terraform, Docker and advanced AWS services
+- 💼 Experience: 1.5+ years as a Programmer Analyst / Cloud Operations Engineer at Cognizant (AWS infrastructure for pharma client)
 - 🎓 Education: MS in Computer Science @ Stevens Institute of Technology
-- 💬 Ask me about: AWS, Docker, MERN stack, Python automation
+- 💬 Ask me about: AWS, Docker, Python automation, Postgres and Distributed Systems
 - 📫 Reach me: tgudelli@stevens.edu / thanmaigudelli220602@gmail.com
 
 ## 🛠️ Tech Stack
